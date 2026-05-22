@@ -1,0 +1,1 @@
+A small python project for managing basic bank operations like viewing balance, deposit and withdraw.<br> Each operation requires a 4 digit PIN to succesfully execute resembling the real world bank opearations.
